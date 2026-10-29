@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+title: "Scoville Splice Codes"
+abstract: >
+  Reproducibility code package for the Scoville Splice / Capsaicin Design Platform
+  publication set. Six named analysis codes (TXOME, FLUXR, KINET, VRANT, CRISP, XSPLC)
+  reproduce all key computational findings from Ford (2026).
+authors:
+  - family-names: "Ford"
+    given-names: "Priyanca Iyengar"
+    orcid: "https://orcid.org/0000-0003-0395-1752"
+    affiliation: "Scoville Splice LLC"
+version: "1.0.0"
+date-released: "2026-10-31"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/CRIMSON-BENCH/scoville-splice-codes"
+url: "https://scovillesplice.farm"
+keywords:
+  - capsaicinoid biosynthesis
+  - Capsicum
+  - CRISPR
+  - metabolic engineering
+  - flux balance analysis
+  - COBRApy
+  - ESM2
+  - plant biotechnology
+  - synthetic biology
+  - reproducibility
+references:
+  - type: article
+    title: >
+      Computational Design of Ten Engineered Capsicum Cultivars Spanning 0.87–2.96M SHU:
+      Vanillylamine Precursor Supply, Not Pun1/AT3, Controls the Scoville Ceiling
+    authors:
+      - family-names: "Ford"
+        given-names: "Priyanca Iyengar"
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.23743695"
+    year: 2026
+  - type: article
+    title: >
+      Capsaicin Without Capsicum: A Computational Framework for Cross-Species
+      Capsaicinoid Pathway Engineering Across 17 Plant Species in Four Engineering Tiers
+    authors:
+      - family-names: "Ford"
+        given-names: "Priyanca Iyengar"
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.23749878"
+    year: 2026

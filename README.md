@@ -4,6 +4,9 @@
 **Affiliation:** Scoville Splice LLC  
 **License:** [CC BY 4.0](LICENSE)
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/CRIMSON-BENCH/scoville-splice-codes/main?labpath=notebooks%2FTXOME.py)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23743695.svg)](https://doi.org/10.5281/zenodo.23743695)
+
 Reproducibility code package for the Scoville Splice / Capsaicin Design Platform publication set.
 Six analysis codes reproduce every key computational finding from two peer-reviewed papers.
 Named codes (all-caps) follow the Scoville Splice Codes naming convention.

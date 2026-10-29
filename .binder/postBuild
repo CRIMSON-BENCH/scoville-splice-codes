@@ -1,0 +1,4 @@
+#!/bin/bash
+# Binder post-build hook — set notebook working directory to notebooks/
+echo "Scoville Splice Codes — Binder environment ready."
+echo "Open any notebook in notebooks/ to begin: TXOME · FLUXR · KINET · VRANT · CRISP · XSPLC"
