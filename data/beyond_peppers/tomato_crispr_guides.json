@@ -1,0 +1,132 @@
+{
+  "pox_targets": [
+    {
+      "gene": "SlPrx1",
+      "locus": "Solyc01g006300",
+      "accession": "NP_001233970.2",
+      "rationale": "Highest fruit-expressed class III peroxidase; phenol oxidation"
+    },
+    {
+      "gene": "SlPrx34",
+      "locus": "Solyc05g046010",
+      "accession": "NP_001234644.2",
+      "rationale": "Defense-related peroxidase; likely capsaicinoid-degrading activity"
+    },
+    {
+      "gene": "SlPrx72",
+      "locus": "Solyc10g076240",
+      "accession": "NP_001296734.1",
+      "rationale": "Lignin/suberization peroxidase; broad substrate specificity"
+    }
+  ],
+  "guides": [
+    {
+      "target_gene": "SlPrx1",
+      "target_locus": "Solyc01g006300",
+      "spacer": "CATCCAGAACGAGCTATCGA",
+      "pam": "NGG",
+      "gc_content": 50.0,
+      "on_target_score": 0.866,
+      "off_target_sites": 1,
+      "specificity_score": 0.95,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "LOW"
+    },
+    {
+      "target_gene": "SlPrx1",
+      "target_locus": "Solyc01g006300",
+      "spacer": "TCCAGGCAGAGCGAGACTGT",
+      "pam": "NGG",
+      "gc_content": 60.0,
+      "on_target_score": 0.749,
+      "off_target_sites": 0,
+      "specificity_score": 1.0,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "LOW"
+    },
+    {
+      "target_gene": "SlPrx1",
+      "target_locus": "Solyc01g006300",
+      "spacer": "ATATGAGGTAATTAAGACAG",
+      "pam": "NGG",
+      "gc_content": 30.0,
+      "on_target_score": 0.674,
+      "off_target_sites": 1,
+      "specificity_score": 0.95,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "LOW"
+    },
+    {
+      "target_gene": "SlPrx34",
+      "target_locus": "Solyc05g046010",
+      "spacer": "TTCGTCAGCGCTATGGAATA",
+      "pam": "NGG",
+      "gc_content": 45.0,
+      "on_target_score": 0.699,
+      "off_target_sites": 2,
+      "specificity_score": 0.9,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "MEDIUM"
+    },
+    {
+      "target_gene": "SlPrx34",
+      "target_locus": "Solyc05g046010",
+      "spacer": "AAGAGTTTTCTATCATACAA",
+      "pam": "NGG",
+      "gc_content": 25.0,
+      "on_target_score": 0.821,
+      "off_target_sites": 4,
+      "specificity_score": 0.8,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "MEDIUM"
+    },
+    {
+      "target_gene": "SlPrx34",
+      "target_locus": "Solyc05g046010",
+      "spacer": "TTGCAGGGGGGAGAGTTATA",
+      "pam": "NGG",
+      "gc_content": 50.0,
+      "on_target_score": 0.89,
+      "off_target_sites": 4,
+      "specificity_score": 0.8,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "MEDIUM"
+    },
+    {
+      "target_gene": "SlPrx72",
+      "target_locus": "Solyc10g076240",
+      "spacer": "GGACGAGGCCCGCCACTGGT",
+      "pam": "NGG",
+      "gc_content": 75.0,
+      "on_target_score": 0.659,
+      "off_target_sites": 4,
+      "specificity_score": 0.8,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "MEDIUM"
+    },
+    {
+      "target_gene": "SlPrx72",
+      "target_locus": "Solyc10g076240",
+      "spacer": "TTCCACCCGCTCAACCAATA",
+      "pam": "NGG",
+      "gc_content": 50.0,
+      "on_target_score": 0.949,
+      "off_target_sites": 3,
+      "specificity_score": 0.85,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "MEDIUM"
+    },
+    {
+      "target_gene": "SlPrx72",
+      "target_locus": "Solyc10g076240",
+      "spacer": "CAAAAGCTCTAGGGCGTAGG",
+      "pam": "NGG",
+      "gc_content": 55.0,
+      "on_target_score": 0.885,
+      "off_target_sites": 1,
+      "specificity_score": 0.95,
+      "edit_type": "SpCas9 knockout (frameshift indel)",
+      "risk": "LOW"
+    }
+  ]
+}

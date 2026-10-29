@@ -1,0 +1,79 @@
+{
+  "total_coexpressed_genes": 16482,
+  "total_tf_regulators": 1770,
+  "genes_per_anchor": {
+    "Pun1/AT3 (capsaicin synthase)": 1662,
+    "Pun1/AT3 (paralog)": 2682,
+    "BCAT (branched-chain aminotransferase)": 1787,
+    "BCAT (paralog 1)": 3076,
+    "BCAT (paralog 2)": 2198,
+    "COMT (caffeic acid methyltransferase)": 2786,
+    "KAS (ketoacyl-CoA synthase)": 4416,
+    "FAR (fatty acyl-CoA reductase 3)": 1087,
+    "FAD2 (fatty acid desaturase)": 3266,
+    "ACL (coniferyl alcohol AT)": 7426,
+    "Acylsugar AT3": 2565
+  },
+  "top_hub_genes": [
+    {
+      "gene": "LOC107855043",
+      "protein": "receptor-like protein EIX1",
+      "n_anchors": 8,
+      "mean_r": 0.922
+    },
+    {
+      "gene": "LOC107871658",
+      "protein": "LOW QUALITY PROTEIN: histone acetyltransferase HAC1-like",
+      "n_anchors": 8,
+      "mean_r": 0.921
+    },
+    {
+      "gene": "LOC107868159",
+      "protein": "mediator of RNA polymerase II transcription subunit 32",
+      "n_anchors": 8,
+      "mean_r": 0.92
+    },
+    {
+      "gene": "LOC107859324",
+      "protein": "protein phosphatase 2C 70",
+      "n_anchors": 8,
+      "mean_r": 0.92
+    },
+    {
+      "gene": "LOC107873419",
+      "protein": "omega-3 fatty acid desaturase, endoplasmic reticulum-like is",
+      "n_anchors": 7,
+      "mean_r": 0.937
+    },
+    {
+      "gene": "LOC107839643",
+      "protein": "F-box/LRR-repeat protein 3",
+      "n_anchors": 7,
+      "mean_r": 0.935
+    },
+    {
+      "gene": "LOC107858980",
+      "protein": "ras-related protein RABF2a isoform X2",
+      "n_anchors": 7,
+      "mean_r": 0.934
+    },
+    {
+      "gene": "LOC107852146",
+      "protein": "probable hydroxyacylglutathione hydrolase 2, chloroplastic",
+      "n_anchors": 7,
+      "mean_r": 0.934
+    },
+    {
+      "gene": "LOC107860017",
+      "protein": "probable ubiquitin-conjugating enzyme E2 18",
+      "n_anchors": 7,
+      "mean_r": 0.933
+    },
+    {
+      "gene": "LOC107871050",
+      "protein": "iron-sulfur assembly protein IscA, chloroplastic isoform X1",
+      "n_anchors": 7,
+      "mean_r": 0.933
+    }
+  ]
+}

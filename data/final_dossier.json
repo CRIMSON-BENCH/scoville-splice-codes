@@ -1,0 +1,522 @@
+{
+  "platform": "Capsaicin Design Platform \u2014 Scoville Splice",
+  "version": "1.0",
+  "date": "2026-10-09",
+  "products": [
+    {
+      "product_num": "01",
+      "product_name": "Verbal Warning",
+      "target_shu": 3000000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 98.2,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 40.0,
+          "dihydrocapsaicin": 30.0,
+          "nordihydrocapsaicin": 15.0,
+          "homodihydrocapsaicin": 10.0,
+          "nonivamide": 5.0
+        },
+        "total_capsaicinoid_mg_g": 223.5,
+        "onset_speed": 6.0,
+        "burn_profile": "Slow-building, deep body burn with radiating chest heat",
+        "onset_description": "delayed 3-5 seconds"
+      },
+      "engineering": {
+        "n_edits": 1,
+        "interventions": [
+          "peroxidase_KO"
+        ],
+        "fold_vs_pepperX": 1.12,
+        "achievable_shu": 5380000,
+        "crispr_guides": 2,
+        "enzyme_mutations": [],
+        "regulatory_targets": []
+      },
+      "risk": {
+        "level": "LOW",
+        "notes": "Single-edit knockout \u2014 well-established in Capsicum",
+        "off_target_risk": "LOW"
+      },
+      "timeline": "6-9 months (transform \u2192 T0 \u2192 T1 seed)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "02",
+      "product_name": "Kill Switch",
+      "target_shu": 3600000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 98.2,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 43.9,
+          "dihydrocapsaicin": 27.6,
+          "nordihydrocapsaicin": 13.6,
+          "homodihydrocapsaicin": 9.2,
+          "nonivamide": 5.8
+        },
+        "total_capsaicinoid_mg_g": 264.2,
+        "onset_speed": 6.3,
+        "burn_profile": "Slow-building, deep body burn with radiating chest heat",
+        "onset_description": "delayed 3-5 seconds"
+      },
+      "engineering": {
+        "n_edits": 1,
+        "interventions": [
+          "peroxidase_KO"
+        ],
+        "fold_vs_pepperX": 1.34,
+        "achievable_shu": 5380000,
+        "crispr_guides": 2,
+        "enzyme_mutations": [],
+        "regulatory_targets": []
+      },
+      "risk": {
+        "level": "LOW",
+        "notes": "Single-edit knockout \u2014 well-established in Capsicum",
+        "off_target_risk": "LOW"
+      },
+      "timeline": "6-9 months (transform \u2192 T0 \u2192 T1 seed)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "03",
+      "product_name": "Hostile Agent",
+      "target_shu": 4300000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 98.2,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 47.8,
+          "dihydrocapsaicin": 25.1,
+          "nordihydrocapsaicin": 12.1,
+          "homodihydrocapsaicin": 8.4,
+          "nonivamide": 6.6
+        },
+        "total_capsaicinoid_mg_g": 311.4,
+        "onset_speed": 6.6,
+        "burn_profile": "Slow-building, deep body burn with radiating chest heat",
+        "onset_description": "delayed 3-5 seconds"
+      },
+      "engineering": {
+        "n_edits": 1,
+        "interventions": [
+          "peroxidase_KO"
+        ],
+        "fold_vs_pepperX": 1.6,
+        "achievable_shu": 5380000,
+        "crispr_guides": 2,
+        "enzyme_mutations": [],
+        "regulatory_targets": []
+      },
+      "risk": {
+        "level": "LOW",
+        "notes": "Single-edit knockout \u2014 well-established in Capsicum",
+        "off_target_risk": "LOW"
+      },
+      "timeline": "6-9 months (transform \u2192 T0 \u2192 T1 seed)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "04",
+      "product_name": "Containment Breach",
+      "target_shu": 5100000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 98.0,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 51.6,
+          "dihydrocapsaicin": 22.7,
+          "nordihydrocapsaicin": 10.7,
+          "homodihydrocapsaicin": 7.7,
+          "nonivamide": 7.3
+        },
+        "total_capsaicinoid_mg_g": 364.5,
+        "onset_speed": 6.9,
+        "burn_profile": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+        "onset_description": "moderate 1-3 seconds"
+      },
+      "engineering": {
+        "n_edits": 1,
+        "interventions": [
+          "peroxidase_KO"
+        ],
+        "fold_vs_pepperX": 1.9,
+        "achievable_shu": 5380000,
+        "crispr_guides": 2,
+        "enzyme_mutations": [],
+        "regulatory_targets": [
+          "MYB-EOBI"
+        ]
+      },
+      "risk": {
+        "level": "LOW",
+        "notes": "Single-edit knockout \u2014 well-established in Capsicum",
+        "off_target_risk": "LOW"
+      },
+      "timeline": "6-9 months (transform \u2192 T0 \u2192 T1 seed)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "05",
+      "product_name": "System Shock",
+      "target_shu": 6000000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.3,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 55.6,
+          "dihydrocapsaicin": 20.2,
+          "nordihydrocapsaicin": 9.2,
+          "homodihydrocapsaicin": 6.9,
+          "nonivamide": 8.1
+        },
+        "total_capsaicinoid_mg_g": 422.9,
+        "onset_speed": 7.2,
+        "burn_profile": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+        "onset_description": "moderate 1-3 seconds"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 2.23,
+        "achievable_shu": 16140000,
+        "crispr_guides": 4,
+        "enzyme_mutations": [],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "06",
+      "product_name": "Venom Protocol",
+      "target_shu": 7000000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.3,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 59.4,
+          "dihydrocapsaicin": 17.8,
+          "nordihydrocapsaicin": 7.8,
+          "homodihydrocapsaicin": 6.1,
+          "nonivamide": 8.9
+        },
+        "total_capsaicinoid_mg_g": 486.9,
+        "onset_speed": 7.5,
+        "burn_profile": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+        "onset_description": "moderate 1-3 seconds"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 2.6,
+        "achievable_shu": 16140000,
+        "crispr_guides": 6,
+        "enzyme_mutations": [
+          {
+            "pos": "S39L",
+            "llr": 2.828,
+            "region": "N-terminal"
+          }
+        ],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9",
+          "ERF5"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "07",
+      "product_name": "Level 4 Pathogen",
+      "target_shu": 8200000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.3,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 63.4,
+          "dihydrocapsaicin": 15.3,
+          "nordihydrocapsaicin": 6.3,
+          "homodihydrocapsaicin": 5.3,
+          "nonivamide": 9.7
+        },
+        "total_capsaicinoid_mg_g": 562.7,
+        "onset_speed": 7.9,
+        "burn_profile": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+        "onset_description": "sub-second"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 3.05,
+        "achievable_shu": 16140000,
+        "crispr_guides": 8,
+        "enzyme_mutations": [
+          {
+            "pos": "S39L",
+            "llr": 2.828,
+            "region": "N-terminal"
+          },
+          {
+            "pos": "L345G",
+            "llr": 2.695,
+            "region": "near DFGWG"
+          }
+        ],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9",
+          "ERF5",
+          "NAC104"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "08",
+      "product_name": "Collateral Damage",
+      "target_shu": 9500000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.5,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 67.2,
+          "dihydrocapsaicin": 12.9,
+          "nordihydrocapsaicin": 4.9,
+          "homodihydrocapsaicin": 4.6,
+          "nonivamide": 10.4
+        },
+        "total_capsaicinoid_mg_g": 643.9,
+        "onset_speed": 8.2,
+        "burn_profile": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+        "onset_description": "sub-second"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 3.53,
+        "achievable_shu": 16140000,
+        "crispr_guides": 8,
+        "enzyme_mutations": [
+          {
+            "pos": "S39L",
+            "llr": 2.828,
+            "region": "N-terminal"
+          },
+          {
+            "pos": "L345G",
+            "llr": 2.695,
+            "region": "near DFGWG"
+          },
+          {
+            "pos": "S39F",
+            "llr": 2.16,
+            "region": "N-terminal"
+          }
+        ],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9",
+          "ERF5",
+          "NAC104"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "09",
+      "product_name": "Extinction Protocol",
+      "target_shu": 11000000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.5,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 71.2,
+          "dihydrocapsaicin": 10.4,
+          "nordihydrocapsaicin": 3.4,
+          "homodihydrocapsaicin": 3.8,
+          "nonivamide": 11.2
+        },
+        "total_capsaicinoid_mg_g": 735.7,
+        "onset_speed": 8.5,
+        "burn_profile": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+        "onset_description": "sub-second"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 4.09,
+        "achievable_shu": 16140000,
+        "crispr_guides": 8,
+        "enzyme_mutations": [
+          {
+            "pos": "S39L",
+            "llr": 2.828,
+            "region": "N-terminal"
+          },
+          {
+            "pos": "L345G",
+            "llr": 2.695,
+            "region": "near DFGWG"
+          },
+          {
+            "pos": "S39F",
+            "llr": 2.16,
+            "region": "N-terminal"
+          }
+        ],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9",
+          "ERF5",
+          "NAC104"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    },
+    {
+      "product_num": "10",
+      "product_name": "D.N.R. (Do Not Resuscitate)",
+      "target_shu": 13000000,
+      "design_confidence": "HIGH \u2014 achievable with established techniques",
+      "composite_score": 91.5,
+      "specification": {
+        "capsaicinoid_blend_pct": {
+          "capsaicin": 75.0,
+          "dihydrocapsaicin": 8.0,
+          "nordihydrocapsaicin": 2.0,
+          "homodihydrocapsaicin": 3.0,
+          "nonivamide": 12.0
+        },
+        "total_capsaicinoid_mg_g": 858.7,
+        "onset_speed": 8.8,
+        "burn_profile": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+        "onset_description": "sub-second"
+      },
+      "engineering": {
+        "n_edits": 2,
+        "interventions": [
+          "peroxidase_KO",
+          "PAL_overexpress"
+        ],
+        "fold_vs_pepperX": 4.83,
+        "achievable_shu": 16140000,
+        "crispr_guides": 8,
+        "enzyme_mutations": [
+          {
+            "pos": "S39L",
+            "llr": 2.828,
+            "region": "N-terminal"
+          },
+          {
+            "pos": "L345G",
+            "llr": 2.695,
+            "region": "near DFGWG"
+          },
+          {
+            "pos": "S39F",
+            "llr": 2.16,
+            "region": "N-terminal"
+          }
+        ],
+        "regulatory_targets": [
+          "MYB-EOBI",
+          "WRKY9",
+          "ERF5",
+          "NAC104"
+        ]
+      },
+      "risk": {
+        "level": "MODERATE",
+        "notes": "Two-edit stack \u2014 requires sequential transformation and screening",
+        "off_target_risk": "MODERATE"
+      },
+      "timeline": "12-18 months (sequential edits \u2192 stacking \u2192 T1)",
+      "chassis_option": "Plant-only (single/dual edit)"
+    }
+  ],
+  "platform_stats": {
+    "total_products": 10,
+    "shu_range": [
+      3000000,
+      13000000
+    ],
+    "crispr_guides": 24,
+    "pathway_genes": 11,
+    "pun1_mutations": 3,
+    "de_genes_significant": 4365,
+    "fba_reactions": 44,
+    "confidence_range": [
+      91.3,
+      98.2
+    ],
+    "theoretical_ceiling_shu": 2421000000
+  },
+  "implementation_tiers": {
+    "tier1_quick_wins": [
+      "01",
+      "02",
+      "03",
+      "04"
+    ],
+    "tier2_medium": [
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "tier3_advanced": []
+  },
+  "chassis_recommendation": "S. cerevisiae CEN.PK2-1C (primary), E. coli BL21(DE3) (screening)"
+}

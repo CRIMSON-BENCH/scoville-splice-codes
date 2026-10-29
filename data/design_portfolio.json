@@ -1,0 +1,402 @@
+[
+  {
+    "product_num": "01",
+    "product_name": "Verbal Warning",
+    "target_shu": 3000000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 100,
+      "plant_viability": 93,
+      "burn_quality": 100,
+      "composite": 98.2
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 40.0,
+      "dihydrocapsaicin": 30.0,
+      "nordihydrocapsaicin": 15.0,
+      "homodihydrocapsaicin": 10.0,
+      "nonivamide": 5.0
+    },
+    "total_capsaicinoid_mg_g": 223.5,
+    "burn_character": "Slow-building, deep body burn with radiating chest heat",
+    "onset": "delayed 3-5 seconds",
+    "interventions": [
+      "peroxidase_KO"
+    ],
+    "n_edits": 1,
+    "fold_vs_pepperX": 1.12,
+    "enzyme_mutations": [],
+    "regulatory_targets": [],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "02",
+    "product_name": "Kill Switch",
+    "target_shu": 3600000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 100,
+      "plant_viability": 93,
+      "burn_quality": 100,
+      "composite": 98.2
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 43.9,
+      "dihydrocapsaicin": 27.6,
+      "nordihydrocapsaicin": 13.6,
+      "homodihydrocapsaicin": 9.2,
+      "nonivamide": 5.8
+    },
+    "total_capsaicinoid_mg_g": 264.2,
+    "burn_character": "Slow-building, deep body burn with radiating chest heat",
+    "onset": "delayed 3-5 seconds",
+    "interventions": [
+      "peroxidase_KO"
+    ],
+    "n_edits": 1,
+    "fold_vs_pepperX": 1.34,
+    "enzyme_mutations": [],
+    "regulatory_targets": [],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "03",
+    "product_name": "Hostile Agent",
+    "target_shu": 4300000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 100,
+      "plant_viability": 93,
+      "burn_quality": 100,
+      "composite": 98.2
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 47.8,
+      "dihydrocapsaicin": 25.1,
+      "nordihydrocapsaicin": 12.1,
+      "homodihydrocapsaicin": 8.4,
+      "nonivamide": 6.6
+    },
+    "total_capsaicinoid_mg_g": 311.4,
+    "burn_character": "Slow-building, deep body burn with radiating chest heat",
+    "onset": "delayed 3-5 seconds",
+    "interventions": [
+      "peroxidase_KO"
+    ],
+    "n_edits": 1,
+    "fold_vs_pepperX": 1.6,
+    "enzyme_mutations": [],
+    "regulatory_targets": [],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "04",
+    "product_name": "Containment Breach",
+    "target_shu": 5100000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 100,
+      "plant_viability": 93,
+      "burn_quality": 99,
+      "composite": 98.0
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 51.6,
+      "dihydrocapsaicin": 22.7,
+      "nordihydrocapsaicin": 10.7,
+      "homodihydrocapsaicin": 7.7,
+      "nonivamide": 7.3
+    },
+    "total_capsaicinoid_mg_g": 364.5,
+    "burn_character": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+    "onset": "moderate 1-3 seconds",
+    "interventions": [
+      "peroxidase_KO"
+    ],
+    "n_edits": 1,
+    "fold_vs_pepperX": 1.9,
+    "enzyme_mutations": [],
+    "regulatory_targets": [
+      "MYB-EOBI"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "05",
+    "product_name": "System Shock",
+    "target_shu": 6000000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 99,
+      "composite": 91.3
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 55.6,
+      "dihydrocapsaicin": 20.2,
+      "nordihydrocapsaicin": 9.2,
+      "homodihydrocapsaicin": 6.9,
+      "nonivamide": 8.1
+    },
+    "total_capsaicinoid_mg_g": 422.9,
+    "burn_character": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+    "onset": "moderate 1-3 seconds",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 2.23,
+    "enzyme_mutations": [],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "06",
+    "product_name": "Venom Protocol",
+    "target_shu": 7000000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 99,
+      "composite": 91.3
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 59.4,
+      "dihydrocapsaicin": 17.8,
+      "nordihydrocapsaicin": 7.8,
+      "homodihydrocapsaicin": 6.1,
+      "nonivamide": 8.9
+    },
+    "total_capsaicinoid_mg_g": 486.9,
+    "burn_character": "Aggressive mid-mouth assault \u2014 hits everywhere simultaneously",
+    "onset": "moderate 1-3 seconds",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 2.6,
+    "enzyme_mutations": [
+      {
+        "pos": "S39L",
+        "llr": 2.828,
+        "region": "N-terminal"
+      }
+    ],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9",
+      "ERF5"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "07",
+    "product_name": "Level 4 Pathogen",
+    "target_shu": 8200000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 99,
+      "composite": 91.3
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 63.4,
+      "dihydrocapsaicin": 15.3,
+      "nordihydrocapsaicin": 6.3,
+      "homodihydrocapsaicin": 5.3,
+      "nonivamide": 9.7
+    },
+    "total_capsaicinoid_mg_g": 562.7,
+    "burn_character": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+    "onset": "sub-second",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 3.05,
+    "enzyme_mutations": [
+      {
+        "pos": "S39L",
+        "llr": 2.828,
+        "region": "N-terminal"
+      },
+      {
+        "pos": "L345G",
+        "llr": 2.695,
+        "region": "near DFGWG"
+      }
+    ],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9",
+      "ERF5",
+      "NAC104"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "08",
+    "product_name": "Collateral Damage",
+    "target_shu": 9500000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 100,
+      "composite": 91.5
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 67.2,
+      "dihydrocapsaicin": 12.9,
+      "nordihydrocapsaicin": 4.9,
+      "homodihydrocapsaicin": 4.6,
+      "nonivamide": 10.4
+    },
+    "total_capsaicinoid_mg_g": 643.9,
+    "burn_character": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+    "onset": "sub-second",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 3.53,
+    "enzyme_mutations": [
+      {
+        "pos": "S39L",
+        "llr": 2.828,
+        "region": "N-terminal"
+      },
+      {
+        "pos": "L345G",
+        "llr": 2.695,
+        "region": "near DFGWG"
+      },
+      {
+        "pos": "S39F",
+        "llr": 2.16,
+        "region": "N-terminal"
+      }
+    ],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9",
+      "ERF5",
+      "NAC104"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "09",
+    "product_name": "Extinction Protocol",
+    "target_shu": 11000000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 100,
+      "composite": 91.5
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 71.2,
+      "dihydrocapsaicin": 10.4,
+      "nordihydrocapsaicin": 3.4,
+      "homodihydrocapsaicin": 3.8,
+      "nonivamide": 11.2
+    },
+    "total_capsaicinoid_mg_g": 735.7,
+    "burn_character": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+    "onset": "sub-second",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 4.09,
+    "enzyme_mutations": [
+      {
+        "pos": "S39L",
+        "llr": 2.828,
+        "region": "N-terminal"
+      },
+      {
+        "pos": "L345G",
+        "llr": 2.695,
+        "region": "near DFGWG"
+      },
+      {
+        "pos": "S39F",
+        "llr": 2.16,
+        "region": "N-terminal"
+      }
+    ],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9",
+      "ERF5",
+      "NAC104"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  },
+  {
+    "product_num": "10",
+    "product_name": "D.N.R. (Do Not Resuscitate)",
+    "target_shu": 13000000,
+    "scores": {
+      "heat_potential": 100,
+      "accumulation": 90,
+      "plant_viability": 76,
+      "burn_quality": 100,
+      "composite": 91.5
+    },
+    "capsaicinoid_blend": {
+      "capsaicin": 75.0,
+      "dihydrocapsaicin": 8.0,
+      "nordihydrocapsaicin": 2.0,
+      "homodihydrocapsaicin": 3.0,
+      "nonivamide": 12.0
+    },
+    "total_capsaicinoid_mg_g": 858.7,
+    "burn_character": "Instantaneous sinus-stripping strike \u2014 no ramp, maximum front-load",
+    "onset": "sub-second",
+    "interventions": [
+      "peroxidase_KO",
+      "PAL_overexpress"
+    ],
+    "n_edits": 2,
+    "fold_vs_pepperX": 4.83,
+    "enzyme_mutations": [
+      {
+        "pos": "S39L",
+        "llr": 2.828,
+        "region": "N-terminal"
+      },
+      {
+        "pos": "L345G",
+        "llr": 2.695,
+        "region": "near DFGWG"
+      },
+      {
+        "pos": "S39F",
+        "llr": 2.16,
+        "region": "N-terminal"
+      }
+    ],
+    "regulatory_targets": [
+      "MYB-EOBI",
+      "WRKY9",
+      "ERF5",
+      "NAC104"
+    ],
+    "design_confidence": "HIGH \u2014 achievable with established techniques"
+  }
+]

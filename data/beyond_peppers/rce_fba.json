@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-RCE-01",
+    "product_name": "Ember Grain",
+    "target_shu": 100,
+    "predicted_shu": 9,
+    "feasibility_pct": 9.2
+  },
+  {
+    "product_id": "SS-RCE-02",
+    "product_name": "Fire Paddy",
+    "target_shu": 1000,
+    "predicted_shu": 124,
+    "feasibility_pct": 12.4
+  },
+  {
+    "product_id": "SS-RCE-03",
+    "product_name": "Dynasty",
+    "target_shu": 10000,
+    "predicted_shu": 1515,
+    "feasibility_pct": 15.1
+  }
+]

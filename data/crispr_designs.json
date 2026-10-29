@@ -1,0 +1,426 @@
+{
+  "peroxidase_KO": [
+    {
+      "name": "POX_LOC107864929_fwd_309",
+      "sequence": "GTCAATGTTGCATCACAGTG",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 309,
+      "gc_pct": 45.0,
+      "score": 105,
+      "target_gene": "LOC107864929",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TGCATCACAGTG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107864929_fwd_408",
+      "sequence": "TTCCCTTGCAACCAGTTCGG",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 408,
+      "gc_pct": 55.0,
+      "score": 105,
+      "target_gene": "LOC107864929",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "CAACCAGTTCGG",
+        "gc_seed": 58.3,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107856092_fwd_107",
+      "sequence": "TCGAAATTCGTGTCCGAACG",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 107,
+      "gc_pct": 50.0,
+      "score": 105,
+      "target_gene": "LOC107856092",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "MODERATE",
+        "seed": "CGTGTCCGAACG",
+        "gc_seed": 66.7,
+        "predicted_offtargets": 1
+      }
+    },
+    {
+      "name": "POX_LOC107856092_fwd_290",
+      "sequence": "AGACAATATATCACTTGCCG",
+      "pam": "GGG",
+      "strand": "+",
+      "position": 290,
+      "gc_pct": 40.0,
+      "score": 105,
+      "target_gene": "LOC107856092",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TATCACTTGCCG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107854033_fwd_276",
+      "sequence": "CAAGCTAAGGAAAAGAGAAG",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 276,
+      "gc_pct": 40.0,
+      "score": 105,
+      "target_gene": "LOC107854033",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "MODERATE",
+        "seed": "GGAAAAGAGAAG",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 1
+      }
+    },
+    {
+      "name": "POX_LOC107854033_fwd_346",
+      "sequence": "TTCCTGAGCAAGGTTCCGTG",
+      "pam": "CGG",
+      "strand": "+",
+      "position": 346,
+      "gc_pct": 55.0,
+      "score": 105,
+      "target_gene": "LOC107854033",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "CAAGGTTCCGTG",
+        "gc_seed": 58.3,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107874082_fwd_444",
+      "sequence": "GGCTTGACAGCCAACAGAAG",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 444,
+      "gc_pct": 55.0,
+      "score": 105,
+      "target_gene": "LOC107874082",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "AGCCAACAGAAG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107874082_fwd_681",
+      "sequence": "CGAAGACTTTGTCCACAAGG",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 681,
+      "gc_pct": 50.0,
+      "score": 105,
+      "target_gene": "LOC107874082",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TTGTCCACAAGG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "POX_LOC107874093_fwd_266",
+      "sequence": "ACCAGCAAATGTTGGTATTG",
+      "pam": "GGG",
+      "strand": "+",
+      "position": 266,
+      "gc_pct": 40.0,
+      "score": 105,
+      "target_gene": "LOC107874093",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "MODERATE",
+        "seed": "ATGTTGGTATTG",
+        "gc_seed": 33.3,
+        "predicted_offtargets": 1
+      }
+    },
+    {
+      "name": "POX_LOC107874093_fwd_267",
+      "sequence": "CCAGCAAATGTTGGTATTGG",
+      "pam": "GGG",
+      "strand": "+",
+      "position": 267,
+      "gc_pct": 45.0,
+      "score": 105,
+      "target_gene": "LOC107874093",
+      "purpose": "Knockout \u2014 stop capsaicinoid degradation",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TGTTGGTATTGG",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    }
+  ],
+  "PAL_promoter": [
+    {
+      "name": "PAL_LOC124885656_5prime_fwd_2",
+      "sequence": "GTGCATTGAATTACAGGTGA",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 2,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC124885656",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "MODERATE",
+        "seed": "AATTACAGGTGA",
+        "gc_seed": 33.3,
+        "predicted_offtargets": 1
+      }
+    },
+    {
+      "name": "PAL_LOC124885656_5prime_fwd_129",
+      "sequence": "GTGAAGTTCATAAAGGTACC",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 129,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC124885656",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "CATAAAGGTACC",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "PAL_LOC107856709_5prime_fwd_102",
+      "sequence": "GGACAATCTTGCAATGATGC",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 102,
+      "gc_pct": 45.0,
+      "score": 100,
+      "target_gene": "LOC107856709",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TTGCAATGATGC",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "PAL_LOC107856709_5prime_fwd_150",
+      "sequence": "AGTCTCTTGTCGAGATCTAA",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 150,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC107856709",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "GTCGAGATCTAA",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "PAL_LOC107871497_5prime_fwd_140",
+      "sequence": "GTCACAACTGAGCCGTATGT",
+      "pam": "CGG",
+      "strand": "+",
+      "position": 140,
+      "gc_pct": 50.0,
+      "score": 100,
+      "target_gene": "LOC107871497",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TGAGCCGTATGT",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "PAL_LOC107871497_5prime_fwd_141",
+      "sequence": "TCACAACTGAGCCGTATGTC",
+      "pam": "GGG",
+      "strand": "+",
+      "position": 141,
+      "gc_pct": 50.0,
+      "score": 100,
+      "target_gene": "LOC107871497",
+      "purpose": "Promoter swap \u2014 replace with CaMV 35S or placenta-specific promoter",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "GAGCCGTATGTC",
+        "gc_seed": 58.3,
+        "predicted_offtargets": 0
+      }
+    }
+  ],
+  "Pun1_mutations": [
+    {
+      "name": "Pun1_S39L_rev_2",
+      "sequence": "ACTTTACAGGAAGCCTGAAG",
+      "pam": "AGG",
+      "strand": "-",
+      "position": 2,
+      "gc_pct": 45.0,
+      "score": 105,
+      "target_gene": "LOC107863900",
+      "mutation": "S39L",
+      "edit_type": "base_edit (C>T at wobble) or prime edit",
+      "purpose": "Precision edit: S39L \u2014 improve catalytic efficiency",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "GGAAGCCTGAAG",
+        "gc_seed": 58.3,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "Pun1_C175S_fwd_23",
+      "sequence": "TGAGCTCCATCATGATTATA",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 23,
+      "gc_pct": 35.0,
+      "score": 90,
+      "target_gene": "LOC107863900",
+      "mutation": "C175S",
+      "edit_type": "base_edit (G>C in codon position 2)",
+      "purpose": "Precision edit: C175S \u2014 improve catalytic efficiency",
+      "offtarget": {
+        "risk": "MODERATE",
+        "seed": "ATCATGATTATA",
+        "gc_seed": 16.7,
+        "predicted_offtargets": 1
+      }
+    },
+    {
+      "name": "Pun1_S39L_rev_2",
+      "sequence": "ATTTTACAGGAAACCTGGAG",
+      "pam": "AGG",
+      "strand": "-",
+      "position": 2,
+      "gc_pct": 40.0,
+      "score": 65,
+      "target_gene": "LOC107868378",
+      "mutation": "S39L",
+      "edit_type": "base_edit (C>T at wobble) or prime edit",
+      "purpose": "Precision edit: S39L \u2014 improve catalytic efficiency",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "GGAAACCTGGAG",
+        "gc_seed": 58.3,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "Pun1_C175S_rev_1",
+      "sequence": "TTGACCATTTGGATACCTGA",
+      "pam": "TGG",
+      "strand": "-",
+      "position": 1,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC107868378",
+      "mutation": "C175S",
+      "edit_type": "base_edit (G>C in codon position 2)",
+      "purpose": "Precision edit: C175S \u2014 improve catalytic efficiency",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TTGGATACCTGA",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    }
+  ],
+  "COMT_promoter": [
+    {
+      "name": "COMT_LOC107862991_5prime_fwd_68",
+      "sequence": "TAGTGCTTCTGTACTTCCTA",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 68,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC107862991",
+      "purpose": "Promoter swap \u2014 constitutive overexpression",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "CTGTACTTCCTA",
+        "gc_seed": 41.7,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "COMT_LOC107862991_5prime_fwd_120",
+      "sequence": "CTTGAAATTATGGCTAAGGC",
+      "pam": "TGG",
+      "strand": "+",
+      "position": 120,
+      "gc_pct": 40.0,
+      "score": 100,
+      "target_gene": "LOC107862991",
+      "purpose": "Promoter swap \u2014 constitutive overexpression",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TATGGCTAAGGC",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "COMT_LOC107866086_5prime_fwd_0",
+      "sequence": "ATGGTGGATAATGCTGCAGG",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 0,
+      "gc_pct": 50.0,
+      "score": 105,
+      "target_gene": "LOC107866086",
+      "purpose": "Promoter swap \u2014 constitutive overexpression",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TAATGCTGCAGG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    },
+    {
+      "name": "COMT_LOC107866086_5prime_fwd_111",
+      "sequence": "GTGGTGCCTGTAGAGTTGGG",
+      "pam": "AGG",
+      "strand": "+",
+      "position": 111,
+      "gc_pct": 60.0,
+      "score": 105,
+      "target_gene": "LOC107866086",
+      "purpose": "Promoter swap \u2014 constitutive overexpression",
+      "offtarget": {
+        "risk": "LOW",
+        "seed": "TGTAGAGTTGGG",
+        "gc_seed": 50.0,
+        "predicted_offtargets": 0
+      }
+    }
+  ]
+}

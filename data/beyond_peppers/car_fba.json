@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-CAR-01",
+    "product_name": "Core Sample",
+    "target_shu": 100,
+    "predicted_shu": 15,
+    "feasibility_pct": 15.5
+  },
+  {
+    "product_id": "SS-CAR-02",
+    "product_name": "Magma Chamber",
+    "target_shu": 1000,
+    "predicted_shu": 209,
+    "feasibility_pct": 20.9
+  },
+  {
+    "product_id": "SS-CAR-03",
+    "product_name": "Mantle",
+    "target_shu": 10000,
+    "predicted_shu": 2553,
+    "feasibility_pct": 25.5
+  }
+]

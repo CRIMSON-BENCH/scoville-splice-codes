@@ -1,0 +1,30 @@
+[
+  {
+    "product_id": "SS-STR-01",
+    "product_name": "Warm Kiss",
+    "target_shu": 500,
+    "predicted_shu": 153,
+    "feasibility_pct": 30.6
+  },
+  {
+    "product_id": "SS-STR-02",
+    "product_name": "Berry Blaze",
+    "target_shu": 5000,
+    "predicted_shu": 1530,
+    "feasibility_pct": 30.6
+  },
+  {
+    "product_id": "SS-STR-03",
+    "product_name": "Crimson Fury",
+    "target_shu": 25000,
+    "predicted_shu": 10328,
+    "feasibility_pct": 41.3
+  },
+  {
+    "product_id": "SS-STR-04",
+    "product_name": "Devil's Dessert",
+    "target_shu": 100000,
+    "predicted_shu": 64260,
+    "feasibility_pct": 64.3
+  }
+]

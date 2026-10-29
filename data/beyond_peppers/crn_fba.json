@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-CRN-01",
+    "product_name": "Static",
+    "target_shu": 100,
+    "predicted_shu": 10,
+    "feasibility_pct": 10.2
+  },
+  {
+    "product_id": "SS-CRN-02",
+    "product_name": "Lightning",
+    "target_shu": 1000,
+    "predicted_shu": 138,
+    "feasibility_pct": 13.8
+  },
+  {
+    "product_id": "SS-CRN-03",
+    "product_name": "Thunderclap",
+    "target_shu": 10000,
+    "predicted_shu": 1683,
+    "feasibility_pct": 16.8
+  }
+]

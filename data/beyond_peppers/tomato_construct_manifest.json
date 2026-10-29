@@ -1,0 +1,82 @@
+[
+  {
+    "product_id": "SS-TOM-01",
+    "product_name": "Ember",
+    "target_shu": "5,000",
+    "pun1_variant": "WT",
+    "construct_length_bp": 4076,
+    "gene_count": 2,
+    "strategy": "pAMT + Pun1(WT) under E8 promoter; minimal payload for mild heat",
+    "promoters": [
+      "E8",
+      "2A11"
+    ],
+    "organism": "Solanum lycopersicum",
+    "tier": 1,
+    "codon_optimization": "Tomato (S. lycopersicum)"
+  },
+  {
+    "product_id": "SS-TOM-02",
+    "product_name": "Magma",
+    "target_shu": "50,000",
+    "pun1_variant": "WT",
+    "construct_length_bp": 4076,
+    "gene_count": 2,
+    "strategy": "pAMT + Pun1(WT) + BCAT overexpression under 2A11; increased acyl branch flux",
+    "promoters": [
+      "E8",
+      "2A11"
+    ],
+    "organism": "Solanum lycopersicum",
+    "tier": 1,
+    "codon_optimization": "Tomato (S. lycopersicum)"
+  },
+  {
+    "product_id": "SS-TOM-03",
+    "product_name": "Pyroclast",
+    "target_shu": "250,000",
+    "pun1_variant": "S39L",
+    "construct_length_bp": 5692,
+    "gene_count": 4,
+    "strategy": "pAMT + Pun1(S39L) + BCAT + KAS under E8; enhanced CS catalytic efficiency",
+    "promoters": [
+      "E8",
+      "2A11"
+    ],
+    "organism": "Solanum lycopersicum",
+    "tier": 1,
+    "codon_optimization": "Tomato (S. lycopersicum)"
+  },
+  {
+    "product_id": "SS-TOM-04",
+    "product_name": "Eruption",
+    "target_shu": "500,000",
+    "pun1_variant": "S39L_L345G",
+    "construct_length_bp": 5692,
+    "gene_count": 4,
+    "strategy": "pAMT + Pun1(S39L+L345G) + BCAT + KAS + POX-KO; double mutant CS + peroxidase knockout",
+    "promoters": [
+      "E8",
+      "2A11"
+    ],
+    "organism": "Solanum lycopersicum",
+    "tier": 1,
+    "codon_optimization": "Tomato (S. lycopersicum)"
+  },
+  {
+    "product_id": "SS-TOM-05",
+    "product_name": "Krakatoa",
+    "target_shu": "1,000,000",
+    "pun1_variant": "S39L_L345G_C175S",
+    "construct_length_bp": 5692,
+    "gene_count": 4,
+    "strategy": "pAMT + Pun1(triple mutant) + BCAT + KAS + POX-KO + PAL-OE; maximum capsaicinoid pathway flux",
+    "promoters": [
+      "E8",
+      "2A11"
+    ],
+    "organism": "Solanum lycopersicum",
+    "tier": 1,
+    "codon_optimization": "Tomato (S. lycopersicum)"
+  }
+]

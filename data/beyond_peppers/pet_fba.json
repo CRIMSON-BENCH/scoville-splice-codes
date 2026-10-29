@@ -1,0 +1,16 @@
+[
+  {
+    "product_id": "SS-PET-01",
+    "product_name": "Petal Burn",
+    "target_shu": 10000,
+    "predicted_shu": 6120,
+    "feasibility_pct": 61.2
+  },
+  {
+    "product_id": "SS-PET-02",
+    "product_name": "Bloom Bomb",
+    "target_shu": 100000,
+    "predicted_shu": 100980,
+    "feasibility_pct": 100
+  }
+]

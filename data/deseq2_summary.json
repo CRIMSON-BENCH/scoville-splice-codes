@@ -1,0 +1,23 @@
+{
+  "analyses": {
+    "peak_vs_early": {
+      "total_genes": 28074,
+      "significant_005": 4365,
+      "up": 2318,
+      "down": 2047
+    },
+    "peak_vs_late": {
+      "total_genes": 26702,
+      "significant_005": 50,
+      "up": 41,
+      "down": 9
+    },
+    "placenta_vs_whole": {
+      "total_genes": 31290,
+      "significant_005": 8331,
+      "up": 4548,
+      "down": 3783
+    }
+  },
+  "pathway_genes": {}
+}

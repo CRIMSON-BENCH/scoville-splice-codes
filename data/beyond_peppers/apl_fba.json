@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-APL-01",
+    "product_name": "Forbidden Bite",
+    "target_shu": 500,
+    "predicted_shu": 129,
+    "feasibility_pct": 25.8
+  },
+  {
+    "product_id": "SS-APL-02",
+    "product_name": "Temptation",
+    "target_shu": 10000,
+    "predicted_shu": 3488,
+    "feasibility_pct": 34.9
+  },
+  {
+    "product_id": "SS-APL-03",
+    "product_name": "Original Sin",
+    "target_shu": 50000,
+    "predicted_shu": 21318,
+    "feasibility_pct": 42.6
+  }
+]

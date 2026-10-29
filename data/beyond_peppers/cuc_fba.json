@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-CUC-01",
+    "product_name": "Cool Burn",
+    "target_shu": 500,
+    "predicted_shu": 112,
+    "feasibility_pct": 22.3
+  },
+  {
+    "product_id": "SS-CUC-02",
+    "product_name": "Paradox",
+    "target_shu": 10000,
+    "predicted_shu": 3012,
+    "feasibility_pct": 30.1
+  },
+  {
+    "product_id": "SS-CUC-03",
+    "product_name": "Contradiction",
+    "target_shu": 50000,
+    "predicted_shu": 18408,
+    "feasibility_pct": 36.8
+  }
+]

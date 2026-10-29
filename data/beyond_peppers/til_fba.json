@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-TIL-01",
+    "product_name": "Green Fuse",
+    "target_shu": 1000,
+    "predicted_shu": 670,
+    "feasibility_pct": 67.0
+  },
+  {
+    "product_id": "SS-TIL-02",
+    "product_name": "Verdant Fire",
+    "target_shu": 25000,
+    "predicted_shu": 22620,
+    "feasibility_pct": 90.5
+  },
+  {
+    "product_id": "SS-TIL-03",
+    "product_name": "Acid Rain",
+    "target_shu": 100000,
+    "predicted_shu": 110587,
+    "feasibility_pct": 100
+  }
+]

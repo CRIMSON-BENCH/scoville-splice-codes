@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-LET-01",
+    "product_name": "Sleeper Agent",
+    "target_shu": 500,
+    "predicted_shu": 89,
+    "feasibility_pct": 17.8
+  },
+  {
+    "product_id": "SS-LET-02",
+    "product_name": "Wake-Up Call",
+    "target_shu": 10000,
+    "predicted_shu": 2410,
+    "feasibility_pct": 24.1
+  },
+  {
+    "product_id": "SS-LET-03",
+    "product_name": "Silent Alarm",
+    "target_shu": 50000,
+    "predicted_shu": 14726,
+    "feasibility_pct": 29.5
+  }
+]

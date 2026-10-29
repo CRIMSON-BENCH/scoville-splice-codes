@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-MEL-01",
+    "product_name": "Sunstroke",
+    "target_shu": 500,
+    "predicted_shu": 108,
+    "feasibility_pct": 21.7
+  },
+  {
+    "product_id": "SS-MEL-02",
+    "product_name": "Heatwave",
+    "target_shu": 10000,
+    "predicted_shu": 2926,
+    "feasibility_pct": 29.3
+  },
+  {
+    "product_id": "SS-MEL-03",
+    "product_name": "Solar Flare",
+    "target_shu": 50000,
+    "predicted_shu": 17882,
+    "feasibility_pct": 35.8
+  }
+]

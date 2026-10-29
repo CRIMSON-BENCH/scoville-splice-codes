@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": "SS-POT-01",
+    "product_name": "Tremor",
+    "target_shu": 1000,
+    "predicted_shu": 694,
+    "feasibility_pct": 69.4
+  },
+  {
+    "product_id": "SS-POT-02",
+    "product_name": "Aftershock",
+    "target_shu": 10000,
+    "predicted_shu": 6944,
+    "feasibility_pct": 69.4
+  },
+  {
+    "product_id": "SS-POT-03",
+    "product_name": "Fault Line",
+    "target_shu": 50000,
+    "predicted_shu": 46875,
+    "feasibility_pct": 93.8
+  },
+  {
+    "product_id": "SS-POT-04",
+    "product_name": "Epicenter",
+    "target_shu": 250000,
+    "predicted_shu": 286461,
+    "feasibility_pct": 100
+  },
+  {
+    "product_id": "SS-POT-05",
+    "product_name": "Richter",
+    "target_shu": 500000,
+    "predicted_shu": 729172,
+    "feasibility_pct": 100
+  }
+]

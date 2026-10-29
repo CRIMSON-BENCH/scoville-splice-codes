@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-GCH-01",
+    "product_name": "Spark",
+    "target_shu": 1000,
+    "predicted_shu": 662,
+    "feasibility_pct": 66.2
+  },
+  {
+    "product_id": "SS-GCH-02",
+    "product_name": "Flare",
+    "target_shu": 25000,
+    "predicted_shu": 22348,
+    "feasibility_pct": 89.4
+  },
+  {
+    "product_id": "SS-GCH-03",
+    "product_name": "Supernova",
+    "target_shu": 100000,
+    "predicted_shu": 109255,
+    "feasibility_pct": 100
+  }
+]

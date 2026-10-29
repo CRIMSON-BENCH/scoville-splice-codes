@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-BRC-01",
+    "product_name": "Brushfire",
+    "target_shu": 100,
+    "predicted_shu": 14,
+    "feasibility_pct": 13.8
+  },
+  {
+    "product_id": "SS-BRC-02",
+    "product_name": "Crucifer Burn",
+    "target_shu": 1000,
+    "predicted_shu": 186,
+    "feasibility_pct": 18.6
+  },
+  {
+    "product_id": "SS-BRC-03",
+    "product_name": "Firestorm",
+    "target_shu": 10000,
+    "predicted_shu": 2279,
+    "feasibility_pct": 22.8
+  }
+]

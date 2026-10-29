@@ -1,0 +1,263 @@
+{
+  "baseline_shu": 2690000,
+  "baseline_pepper": "Pepper X",
+  "theoretical_ceiling_shu": 16000000,
+  "pure_capsaicin_shu": 16000000,
+  "products": [
+    {
+      "product_num": "01",
+      "product_name": "Verbal Warning",
+      "target_shu": 3000000,
+      "target_mg_g": 223.5,
+      "fold_vs_pepperX": 1.12,
+      "interventions_needed": [
+        "peroxidase_KO"
+      ],
+      "n_interventions": 1,
+      "cumulative_fold": 2.0,
+      "feasibility": "defensible",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 3000000,
+      "corrected_shu": 861228,
+      "pct_dry_weight": 5.38,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "02",
+      "product_name": "Kill Switch",
+      "target_shu": 3600000,
+      "target_mg_g": 264.2,
+      "fold_vs_pepperX": 1.34,
+      "interventions_needed": [
+        "peroxidase_KO"
+      ],
+      "n_interventions": 1,
+      "cumulative_fold": 2.0,
+      "feasibility": "defensible",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 3600000,
+      "corrected_shu": 1123872,
+      "pct_dry_weight": 7.02,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "03",
+      "product_name": "Hostile Agent",
+      "target_shu": 4300000,
+      "target_mg_g": 311.4,
+      "fold_vs_pepperX": 1.6,
+      "interventions_needed": [
+        "peroxidase_KO"
+      ],
+      "n_interventions": 1,
+      "cumulative_fold": 2.0,
+      "feasibility": "defensible",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 4300000,
+      "corrected_shu": 1374300,
+      "pct_dry_weight": 8.59,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "04",
+      "product_name": "Containment Breach",
+      "target_shu": 5100000,
+      "target_mg_g": 364.5,
+      "fold_vs_pepperX": 1.9,
+      "interventions_needed": [
+        "peroxidase_KO"
+      ],
+      "n_interventions": 1,
+      "cumulative_fold": 2.0,
+      "feasibility": "defensible",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 5100000,
+      "corrected_shu": 1612512,
+      "pct_dry_weight": 10.08,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "05",
+      "product_name": "System Shock",
+      "target_shu": 6000000,
+      "target_mg_g": 422.9,
+      "fold_vs_pepperX": 2.23,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 6000000,
+      "corrected_shu": 1838508,
+      "pct_dry_weight": 11.49,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "06",
+      "product_name": "Venom Protocol",
+      "target_shu": 7000000,
+      "target_mg_g": 486.9,
+      "fold_vs_pepperX": 2.6,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 7000000,
+      "corrected_shu": 2052288,
+      "pct_dry_weight": 12.83,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "07",
+      "product_name": "Level 4 Pathogen",
+      "target_shu": 8200000,
+      "target_mg_g": 562.7,
+      "fold_vs_pepperX": 3.05,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 8200000,
+      "corrected_shu": 2253852,
+      "pct_dry_weight": 14.09,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "08",
+      "product_name": "Collateral Damage",
+      "target_shu": 9500000,
+      "target_mg_g": 643.9,
+      "fold_vs_pepperX": 3.53,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 9500000,
+      "corrected_shu": 2443200,
+      "pct_dry_weight": 15.27,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "09",
+      "product_name": "Extinction Protocol",
+      "target_shu": 11000000,
+      "target_mg_g": 735.7,
+      "fold_vs_pepperX": 4.09,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 11000000,
+      "corrected_shu": 2785248,
+      "pct_dry_weight": 17.41,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    },
+    {
+      "product_num": "10",
+      "product_name": "D.N.R.",
+      "target_shu": 13000000,
+      "target_mg_g": 858.7,
+      "fold_vs_pepperX": 4.83,
+      "interventions_needed": [
+        "peroxidase_KO",
+        "PAL_overexpress"
+      ],
+      "n_interventions": 2,
+      "cumulative_fold": 6.0,
+      "feasibility": "beyond_measured",
+      "limiting_factor": "none \u2014 achievable with interventions listed",
+      "target_shu_ORIGINAL_INFLATED": 13000000,
+      "corrected_shu": 2937948,
+      "pct_dry_weight": 18.36,
+      "note": "corrected; see CORRECTED_BASELINE.json"
+    }
+  ],
+  "interventions": {
+    "PAL_overexpress": {
+      "name": "PAL overexpression (CaMV 35S promoter)",
+      "target": "phenylpropanoid entry",
+      "fold_increase": 3.0,
+      "difficulty": "moderate",
+      "precedent": "Demonstrated in tobacco, Arabidopsis"
+    },
+    "COMT_overexpress": {
+      "name": "COMT overexpression + promoter swap",
+      "target": "vanilloid ring methylation",
+      "fold_increase": 2.5,
+      "difficulty": "moderate",
+      "precedent": "COMT upregulation increases vanillin pathway flux"
+    },
+    "pAMT_rescue": {
+      "name": "pAMT functional rescue (if non-functional in superhots)",
+      "target": "vanillylamine synthesis",
+      "fold_increase": 2.0,
+      "difficulty": "easy",
+      "precedent": "C. annuum pAMT loss-of-function is known"
+    },
+    "Pun1_overexpress": {
+      "name": "Pun1/AT3 copy number + promoter engineering",
+      "target": "condensation capacity",
+      "fold_increase": 4.0,
+      "difficulty": "moderate",
+      "precedent": "Already highly expressed at 38,155 baseMean"
+    },
+    "peroxidase_KO": {
+      "name": "Peroxidase knockout (CRISPR)",
+      "target": "capsaicinoid degradation",
+      "fold_increase": 2.0,
+      "difficulty": "easy",
+      "precedent": "Peroxidase degrades capsaicinoids in late fruit"
+    },
+    "BCAT_overexpress": {
+      "name": "BCAT overexpression",
+      "target": "branched acyl-CoA supply",
+      "fold_increase": 2.5,
+      "difficulty": "moderate",
+      "precedent": "BCAT is highly induced naturally (log2FC +12.8)"
+    },
+    "FAD2_tuning": {
+      "name": "FAD2 expression tuning",
+      "target": "capsaicin/dihydro ratio",
+      "fold_increase": 1.0,
+      "difficulty": "moderate",
+      "precedent": "Controls unsaturation, not total yield"
+    },
+    "placenta_expansion": {
+      "name": "Placenta tissue volume increase",
+      "target": "biosynthetic tissue mass",
+      "fold_increase": 2.0,
+      "difficulty": "hard",
+      "precedent": "Requires morphogenesis TF manipulation"
+    },
+    "accumulation_duration": {
+      "name": "Extended accumulation window (late senescence delay)",
+      "target": "production duration",
+      "fold_increase": 1.5,
+      "difficulty": "moderate",
+      "precedent": "DE shows pathway stays on past peak (Phase 2.2)"
+    }
+  },
+  "_correction_notice": "CORRECTED 2026-10-24: original theoretical_ceiling_shu (2.421e9) was ~151x pure capsaicin and physically impossible. SHU is a concentration ratio capped at 16,000,000 (pure capsaicin = 100% dry weight). See products/CORRECTED_BASELINE.json.",
+  "theoretical_ceiling_note": "pure capsaicin; a fruit cannot reach this",
+  "max_measured_shu": 1700000,
+  "max_measured_note": "~10.6% dry weight, highest ever measured in a pepper"
+}

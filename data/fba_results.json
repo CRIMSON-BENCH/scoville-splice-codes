@@ -1,0 +1,266 @@
+{
+  "max_total": {
+    "status": "optimal",
+    "objective_value": 333.33,
+    "fluxes": {
+      "PAL": 333.33,
+      "C4H": 333.33,
+      "4CL": 333.33,
+      "HCT": 333.33,
+      "COMT": 333.33,
+      "VR": 333.33,
+      "pAMT": 333.33,
+      "BCAT_val": 333.33,
+      "KAS_C9": 333.33,
+      "Pun1_ndc": 333.33,
+      "EX_phe": -333.33,
+      "EX_val": -333.33,
+      "EX_CoA": 666.67,
+      "EX_ATP": -333.33,
+      "EX_NADPH": -666.67,
+      "EX_O2": -333.33,
+      "EX_SAM": -333.33,
+      "EX_malonylCoA": -666.67,
+      "SK_CO2": 1000.0,
+      "SK_NH4": 666.67,
+      "SK_ADP": 333.33,
+      "SK_NADP": 666.67,
+      "SK_SAH": 333.33,
+      "DM_nordihydrocapsaicin": 333.33,
+      "total_capsaicinoid": 333.33
+    }
+  },
+  "sensitivity": {
+    "PAL": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "C4H": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "4CL": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "HCT": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "COMT": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "VR": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "pAMT": {
+      "impact_50pct": 50.0,
+      "impact_90pct": 90.0
+    },
+    "BCAT_val": {
+      "impact_50pct": 12.5,
+      "impact_90pct": 22.5
+    },
+    "KAS_C10": {
+      "impact_50pct": 0.0,
+      "impact_90pct": 0.0
+    },
+    "FAD2": {
+      "impact_50pct": 0.0,
+      "impact_90pct": 0.0
+    },
+    "Pun1_cap": {
+      "impact_50pct": 0.0,
+      "impact_90pct": 0.0
+    },
+    "Pun1_dhc": {
+      "impact_50pct": 0.0,
+      "impact_90pct": 0.0
+    },
+    "POX_cap": {
+      "impact_50pct": 0.0,
+      "impact_90pct": 0.0
+    }
+  },
+  "product_fluxes": [
+    {
+      "product": "Heat 01 \u2014 Verbal Warning",
+      "target_shu": 3000000,
+      "total_flux": 100.0,
+      "phe_demand": -253.8,
+      "val_demand": -238.8,
+      "leu_demand": -10.0,
+      "malonyl_demand": 751.2,
+      "FAD2_flux": 93.8,
+      "Pun1_total": 253.8
+    },
+    {
+      "product": "Heat 02 \u2014 Kill Switch",
+      "target_shu": 3600000,
+      "total_flux": 100.1,
+      "phe_demand": -253.4,
+      "val_demand": -238.4,
+      "leu_demand": -9.2,
+      "malonyl_demand": 752.4,
+      "FAD2_flux": 97.2,
+      "Pun1_total": 253.4
+    },
+    {
+      "product": "Heat 03 \u2014 Hostile Agent",
+      "target_shu": 4300000,
+      "total_flux": 100.0,
+      "phe_demand": -253.0,
+      "val_demand": -238.0,
+      "leu_demand": -8.4,
+      "malonyl_demand": 753.6,
+      "FAD2_flux": 100.8,
+      "Pun1_total": 253.0
+    },
+    {
+      "product": "Heat 04 \u2014 Containment Breach",
+      "target_shu": 5100000,
+      "total_flux": 100.0,
+      "phe_demand": -252.7,
+      "val_demand": -237.7,
+      "leu_demand": -7.7,
+      "malonyl_demand": 754.6,
+      "FAD2_flux": 104.3,
+      "Pun1_total": 252.7
+    },
+    {
+      "product": "Heat 05 \u2014 System Shock",
+      "target_shu": 6000000,
+      "total_flux": 100.0,
+      "phe_demand": -252.3,
+      "val_demand": -237.3,
+      "leu_demand": -6.9,
+      "malonyl_demand": 755.8,
+      "FAD2_flux": 107.9,
+      "Pun1_total": 252.3
+    },
+    {
+      "product": "Heat 06 \u2014 Venom Protocol",
+      "target_shu": 7000000,
+      "total_flux": 100.0,
+      "phe_demand": -252.0,
+      "val_demand": -236.9,
+      "leu_demand": -6.1,
+      "malonyl_demand": 757.0,
+      "FAD2_flux": 111.3,
+      "Pun1_total": 252.0
+    },
+    {
+      "product": "Heat 07 \u2014 Level 4 Pathogen",
+      "target_shu": 8200000,
+      "total_flux": 100.0,
+      "phe_demand": -251.6,
+      "val_demand": -236.6,
+      "leu_demand": -5.3,
+      "malonyl_demand": 758.1,
+      "FAD2_flux": 115.0,
+      "Pun1_total": 251.6
+    },
+    {
+      "product": "Heat 08 \u2014 Collateral Damage",
+      "target_shu": 9500000,
+      "total_flux": 100.0,
+      "phe_demand": -251.2,
+      "val_demand": -236.2,
+      "leu_demand": -4.6,
+      "malonyl_demand": 759.2,
+      "FAD2_flux": 118.4,
+      "Pun1_total": 251.2
+    },
+    {
+      "product": "Heat 09 \u2014 Extinction Protocol",
+      "target_shu": 11000000,
+      "total_flux": 100.0,
+      "phe_demand": -250.9,
+      "val_demand": -235.8,
+      "leu_demand": -3.8,
+      "malonyl_demand": 760.4,
+      "FAD2_flux": 122.0,
+      "Pun1_total": 250.8
+    },
+    {
+      "product": "Heat 10 \u2014 D.N.R. (Do Not Resuscitate)",
+      "target_shu": 13000000,
+      "total_flux": 100.0,
+      "phe_demand": -250.5,
+      "val_demand": -235.5,
+      "leu_demand": -3.0,
+      "malonyl_demand": 761.5,
+      "FAD2_flux": 125.5,
+      "Pun1_total": 250.5
+    }
+  ],
+  "bottleneck_ranking": [
+    {
+      "reaction": "PAL",
+      "name": "Phenylalanine ammonia-lyase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "C4H",
+      "name": "Cinnamate 4-hydroxylase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "4CL",
+      "name": "4-Coumarate:CoA ligase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "HCT",
+      "name": "Hydroxycinnamoyltransferase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "COMT",
+      "name": "Caffeic acid O-methyltransferase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "VR",
+      "name": "Vanillin synthase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "pAMT",
+      "name": "Putative aminotransferase",
+      "impact_90pct": 90.0
+    },
+    {
+      "reaction": "BCAT_val",
+      "name": "BCAT (valine)",
+      "impact_90pct": 22.5
+    },
+    {
+      "reaction": "KAS_C10",
+      "name": "KAS elongation (C10 branched)",
+      "impact_90pct": 0.0
+    },
+    {
+      "reaction": "FAD2",
+      "name": "Fatty acid desaturase 2",
+      "impact_90pct": 0.0
+    },
+    {
+      "reaction": "Pun1_cap",
+      "name": "Pun1 \u2192 capsaicin",
+      "impact_90pct": 0.0
+    },
+    {
+      "reaction": "Pun1_dhc",
+      "name": "Pun1 \u2192 dihydrocapsaicin",
+      "impact_90pct": 0.0
+    },
+    {
+      "reaction": "POX_cap",
+      "name": "Peroxidase (capsaicin)",
+      "impact_90pct": 0.0
+    }
+  ]
+}

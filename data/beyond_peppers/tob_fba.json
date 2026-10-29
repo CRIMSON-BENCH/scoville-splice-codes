@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "SS-TOB-01",
+    "product_name": "Proof of Concept",
+    "target_shu": 10000,
+    "predicted_shu": 6502,
+    "feasibility_pct": 65.0
+  },
+  {
+    "product_id": "SS-TOB-02",
+    "product_name": "Benchmark",
+    "target_shu": 100000,
+    "predicted_shu": 87784,
+    "feasibility_pct": 87.8
+  },
+  {
+    "product_id": "SS-TOB-03",
+    "product_name": "Threshold",
+    "target_shu": 500000,
+    "predicted_shu": 536456,
+    "feasibility_pct": 100
+  }
+]

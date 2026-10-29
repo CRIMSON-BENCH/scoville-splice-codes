@@ -1,0 +1,47 @@
+[
+  {
+    "product_id": "SS-EGG-01",
+    "product_name": "Smolder",
+    "target_shu": 5000,
+    "predicted_shu": 2258,
+    "feasibility_pct": 45.2,
+    "glycoalkaloid_drain_pct": 10.0,
+    "bottleneck": "acyl (BCAT/KAS+glycoalkaloid competition)"
+  },
+  {
+    "product_id": "SS-EGG-02",
+    "product_name": "Singularity",
+    "target_shu": 50000,
+    "predicted_shu": 22583,
+    "feasibility_pct": 45.2,
+    "glycoalkaloid_drain_pct": 10.0,
+    "bottleneck": "acyl (BCAT/KAS+glycoalkaloid competition)"
+  },
+  {
+    "product_id": "SS-EGG-03",
+    "product_name": "Antimatter",
+    "target_shu": 250000,
+    "predicted_shu": 152434,
+    "feasibility_pct": 61.0,
+    "glycoalkaloid_drain_pct": 10.0,
+    "bottleneck": "acyl (BCAT/KAS+glycoalkaloid competition)"
+  },
+  {
+    "product_id": "SS-EGG-04",
+    "product_name": "Dark Energy",
+    "target_shu": 500000,
+    "predicted_shu": 436234,
+    "feasibility_pct": 87.2,
+    "glycoalkaloid_drain_pct": 10.0,
+    "bottleneck": "acyl (BCAT/KAS+glycoalkaloid competition)"
+  },
+  {
+    "product_id": "SS-EGG-05",
+    "product_name": "Event Horizon",
+    "target_shu": 1000000,
+    "predicted_shu": 1110413,
+    "feasibility_pct": 100,
+    "glycoalkaloid_drain_pct": 10.0,
+    "bottleneck": "acyl (BCAT/KAS+glycoalkaloid competition)"
+  }
+]
