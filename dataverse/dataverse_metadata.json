@@ -1,0 +1,194 @@
+{
+  "datasetVersion": {
+    "license": {
+      "name": "CC BY 4.0",
+      "uri": "http://creativecommons.org/licenses/by/4.0"
+    },
+    "metadataBlocks": {
+      "citation": {
+        "displayName": "Citation Metadata",
+        "fields": [
+          {
+            "typeName": "title",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Scoville Splice: Computational Capsaicinoid Engineering Dataset — Papers and Data"
+          },
+          {
+            "typeName": "author",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ford, Priyanca Iyengar"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Scoville Splice LLC"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0003-0395-1752"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "datasetContact",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "datasetContactEmail": {
+                  "typeName": "datasetContactEmail",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "noreply@scovillesplice.farm"
+                },
+                "datasetContactName": {
+                  "typeName": "datasetContactName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ford, Priyanca Iyengar"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "dsDescription",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "dsDescriptionValue": {
+                  "typeName": "dsDescriptionValue",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Computational biology dataset for the Scoville Splice capsaicinoid engineering project. Includes pre-computed flux balance analysis results (37 metabolites, 44 reactions, COBRApy), DESeq2 RNA-seq differential expression summaries, CRISPR-SpCas9 guide designs for 10 engineered Capsicum cultivars spanning 3–13M SHU, ESM2 protein language model variant scores for Pun1/AT3, cross-species capsaicinoid engineering data for 17 plant species, and all 12 associated research papers (PDF). Key findings: Pun1/AT3 flux control coefficient = 0; COMT is the operative bottleneck (69% expression crash 24→34 DPA); sustained-COMT ODE kinetics yield 1.78× vanillylamine; ESM2 triple mutant S39L+L345G+C175S achieves 2.86× Pun1 Vmax. Reproducibility code: CRIMSON-BENCH/scoville-splice-codes on GitHub (Binder-enabled). Raw RNA-seq FASTQ (~120 Gb) in NCBI SRA BioProject PRJNA523380. Genome sequences in NCBI GenBank QB169135–QB169174 (embargo until October 25, 2027)."
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "subject",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": ["Agricultural Sciences", "Life Sciences"]
+          },
+          {
+            "typeName": "keyword",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "capsaicinoid biosynthesis"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "Capsicum"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "CRISPR-Cas9"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "metabolic engineering"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "flux balance analysis"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "COBRApy"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "ESM2"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "Pun1/AT3 capsaicin synthase"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "COMT bottleneck"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "cross-species engineering"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "synthetic biology"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "plant biotechnology"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "Scoville heat unit"}},
+              {"keywordValue": {"typeName": "keywordValue", "multiple": false, "typeClass": "primitive", "value": "open science"}}
+            ]
+          },
+          {
+            "typeName": "publication",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ford, Priyanca Iyengar (2026). Computational Design of Ten Engineered Capsicum Cultivars Spanning 0.87–2.96M SHU. Zenodo. https://doi.org/10.5281/zenodo.23743695"
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.5281/zenodo.23743695"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://doi.org/10.5281/zenodo.23743695"
+                }
+              },
+              {
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ford, Priyanca Iyengar (2026). Capsaicin Without Capsicum: Cross-Species Capsaicinoid Pathway Engineering Across 17 Plant Species. Zenodo. https://doi.org/10.5281/zenodo.23749878"
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.5281/zenodo.23749878"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://doi.org/10.5281/zenodo.23749878"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "language",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": ["English"]
+          },
+          {
+            "typeName": "productionDate",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "2026-10-31"
+          },
+          {
+            "typeName": "depositor",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Ford, Priyanca Iyengar"
+          }
+        ]
+      }
+    }
+  }
+}
