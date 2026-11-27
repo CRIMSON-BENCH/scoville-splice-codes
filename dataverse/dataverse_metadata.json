@@ -87,7 +87,7 @@
             "typeName": "subject",
             "multiple": true,
             "typeClass": "controlledVocabulary",
-            "value": ["Agricultural Sciences", "Life Sciences"]
+            "value": ["Agricultural Sciences", "Medicine, Health and Life Sciences"]
           },
           {
             "typeName": "keyword",
